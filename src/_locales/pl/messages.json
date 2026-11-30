@@ -146,7 +146,7 @@
         "message": "Automatyczny wybór instancji"
     },
     "redirectGoogle": {
-        "message": "Przekieruj Google"
+        "message": "Przekieruj Google i Bing"
     },
     "embedFrontend": {
         "message": "Frontend osadzania"
