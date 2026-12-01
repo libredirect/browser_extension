@@ -149,7 +149,7 @@
         "message": "自动挑选实例"
     },
     "redirectGoogle": {
-        "message": "重定向 Google"
+        "message": "重定向 Google 和 Bing"
     },
     "search_frontend": {
         "message": "搜索前端"
