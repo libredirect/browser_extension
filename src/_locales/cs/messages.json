@@ -149,7 +149,7 @@
         "message": "Služba vyhledávání"
     },
     "redirectGoogle": {
-        "message": "Přesměrovat Google"
+        "message": "Přesměrovat Google a Bing"
     },
     "search_frontend": {
         "message": "Hledat frontend"
