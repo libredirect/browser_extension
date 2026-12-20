@@ -1,1 +1,137 @@
-{}
+{
+    "extensionName": {
+        "message": "LibRedirect"
+    },
+    "extensionDescription": {
+        "message": "Ett webbläsartillägg som omdirigerar populära webbplatser till alternativa gränssnitt och bakomliggande tjänster som värnar om din integritet"
+    },
+    "switchInstance": {
+        "message": "Byt instans"
+    },
+    "settings": {
+        "message": "Inställningar"
+    },
+    "general": {
+        "message": "Allmänt"
+    },
+    "theme": {
+        "message": "Tema"
+    },
+    "light": {
+        "message": "Ljust"
+    },
+    "dark": {
+        "message": "Mörkt"
+    },
+    "auto": {
+        "message": "Automatiskt"
+    },
+    "excludeFromRedirecting": {
+        "message": "Undantagen från omdirigering"
+    },
+    "importSettings": {
+        "message": "Importera inställningar"
+    },
+    "exportSettings": {
+        "message": "Exportera inställningar"
+    },
+    "resetSettings": {
+        "message": "Återställ inställningar"
+    },
+    "enable": {
+        "message": "Aktivera"
+    },
+    "showInPopup": {
+        "message": "Visa i popupfönstret"
+    },
+    "frontend": {
+        "message": "Gränssnitt"
+    },
+    "redirectType": {
+        "message": "Typ av omdirigering"
+    },
+    "both": {
+        "message": "båda"
+    },
+    "onlyEmbedded": {
+        "message": "endast inbäddade"
+    },
+    "onlyNotEmbedded": {
+        "message": "endast ej inbäddade"
+    },
+    "addYourFavoriteInstances": {
+        "message": "Lägg till dina favoritinstanser"
+    },
+    "copyOriginal": {
+        "message": "Kopiera originalet"
+    },
+    "copied": {
+        "message": "Kopierat"
+    },
+    "redirectToOriginal": {
+        "message": "Omdirigera till originalet"
+    },
+    "redirectLink": {
+        "message": "Försök omdirigera"
+    },
+    "about": {
+        "message": "Om"
+    },
+    "unsupportedIframesHandling": {
+        "message": "Hantering av inbäddningar utan stöd"
+    },
+    "fetchPublicInstances": {
+        "message": "Hämta offentliga instanser"
+    },
+    "disable": {
+        "message": "Inaktivera"
+    },
+    "pingInstances": {
+        "message": "Pinga instanser"
+    },
+    "exportSettingsToSync": {
+        "message": "Exportera inställningar till synkronisering"
+    },
+    "importSettingsFromSync": {
+        "message": "Importera inställningar från synkronisering"
+    },
+    "services": {
+        "message": "Tjänster"
+    },
+    "service": {
+        "message": "Tjänst"
+    },
+    "bookmarksMenu": {
+        "message": "Bokmärkesmeny"
+    },
+    "redirectOnlyInIncognito": {
+        "message": "Omdirigera endast i inkognitoläge"
+    },
+    "bypass": {
+        "message": "Hoppa över"
+    },
+    "block": {
+        "message": "Blockera"
+    },
+    "searchHint": {
+        "message": "Ange LibRedirect som standardsökmotor. För anvisningar för Chromium-baserade webbläsare, klicka <a href='https://libredirect.manerakai.com/docs.html#search_engine_chromium' target='_blank' rel='noopener noreferrer'>här</a>."
+    },
+    "redirect": {
+        "message": "Omdirigera"
+    },
+    "autoPickInstance": {
+        "message": "Välj instans automatiskt"
+    },
+    "redirectGoogle": {
+        "message": "Omdirigera Google och Bing"
+    },
+    "search_frontend": {
+        "message": "Sökgränssnitt"
+    },
+    "searchService": {
+        "message": "Söktjänst"
+    },
+    "embedFrontend": {
+        "message": "Gränssnitt för inbäddning"
+    }
+}
