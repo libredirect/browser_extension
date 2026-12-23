@@ -42,7 +42,7 @@
         "message": "Pakalpojums"
     },
     "bypass": {
-        "message": "Apiet"
+        "message": "Apiet — rādīt avota vietnē"
     },
     "switchInstance": {
         "message": "Mainīt servera instanci"
@@ -105,7 +105,7 @@
         "message": "Pārbaudīt servera instanču pieejamību"
     },
     "redirectGoogle": {
-        "message": "Novirzīt Google"
+        "message": "Novirzīt Google un Bing"
     },
     "search_frontend": {
         "message": "Meklēšanas lietotājsaskarne"
@@ -127,5 +127,11 @@
     },
     "redirectOnlyInIncognito": {
         "message": "Novirzīt tikai inkognito režīmā"
+    },
+    "searchHint": {
+        "message": "Iestatiet LibRedirect par noklusējuma meklētājprogrammu. Norādījumus, kā to izdarīt Chromium pārlūkos, skatiet <a href='https://libredirect.manerakai.com/docs.html#search_engine_chromium' target='_blank' rel='noopener noreferrer'>šeit</a>."
+    },
+    "unsupportedIframesHandling": {
+        "message": "Neatbalstīto iegulto elementu apstrāde"
     }
 }
