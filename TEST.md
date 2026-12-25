@@ -9,6 +9,16 @@
 - Copy original links.
 - Keyboard shortcuts.
 
+## Automated tests
+
+`npm run test:redirects` checks most of the above in Node, without a browser, a
+network connection or `pnpm install`. The links and the expected results are in
+[tests/redirects.test.js](./tests/redirects.test.js). When you add a service, add
+a link for it there.
+
+It doesn't check that the instances are online, the popup and options pages, or
+syncing settings.
+
 ## Websites
 
 > [!NOTE]
