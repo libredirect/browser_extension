@@ -143,7 +143,7 @@
         "message": "Yönlendir"
     },
     "redirectGoogle": {
-        "message": "Yönlendir (Google)"
+        "message": "Yönlendir (Google ve Bing)"
     },
     "search_frontend": {
         "message": "Arama Ön Ucu"
