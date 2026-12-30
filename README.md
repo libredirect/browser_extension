@@ -95,7 +95,7 @@ See [TEST.md](./TEST.md).
 ## Privacy Policy
 
 - Nothing is collected.
-- All URL redirections work locally, except for OpenStreetMap reverse geocoding,
+- All URL redirections work locally, except for OpenStreetMap geocoding,
   which is done via the
   [OSM Nominatim API](https://nominatim.org/release-docs/develop/api/Overview).
 - By default, the list of instances is fetched from GitHub. Alternatively, it
