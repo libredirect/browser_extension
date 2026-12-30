@@ -31,13 +31,16 @@
   let redirect
   let frontend
   let service
+  const getRedirect = () => servicesHelper.redirectAsync(url, "main_frame", null, null, false, true)
   browser.tabs.query({ active: true, currentWindow: true }, async tabs => {
     if (tabs[0].url) {
       url = new URL(tabs[0].url)
       servicesHelper.switchInstance(url).then(r => (switchInstance = r))
       servicesHelper.reverse(url).then(r => (redirectToOriginal = r))
-      servicesHelper.redirectAsync(url, "main_frame", null, null, false, true).then(r => (redirect = r))
-      servicesHelper.computeServiceFrontend(url).then(r => ({ service, frontend } = r))
+      const r = await servicesHelper.computeServiceFrontend(url)
+      if (r) ({ service, frontend } = r)
+      // Map links can look up addresses online, so they're only resolved on click
+      redirect = service === "maps" && !frontend ? true : await getRedirect()
     }
   })
 
@@ -59,8 +62,10 @@
       class="interactive"
       on:click={() => {
         browser.tabs.query({ active: true, currentWindow: true }, tabs => {
-          browser.runtime.sendMessage({ message: "redirect", tabId: tabs[0].id }, () => {
-            browser.tabs.update({ url: redirect }, () => {
+          browser.runtime.sendMessage({ message: "redirect", tabId: tabs[0].id }, async () => {
+            const newUrl = await getRedirect()
+            if (!newUrl) return
+            browser.tabs.update({ url: newUrl }, () => {
               window.close()
             })
           })
