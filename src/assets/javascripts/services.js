@@ -502,13 +502,13 @@ function rewrite(url, originUrl, frontend, randomInstance, type) {
         return `${randomInstance}/search.php?query=${encodeURIComponent(query)}`
       }
       if (url.hostname.endsWith("bandcamp.com")) {
-        const regex = /^(.*)\.bandcamp\.com/.exec(url.hostname)
-        if ((url.pathname == "/" || url.pathname == "/music") && regex != null && regex.length == 2) {
-          const artist = regex[1]
+        const artist = /^(.*)\.bandcamp\.com/.exec(url.hostname)?.[1]
+        if ((url.pathname == "/" || url.pathname == "/music") && artist) {
           return `${randomInstance}/artist.php?name=${artist}`
         } else {
           const regex = /^\/(.*)\/(.*)/.exec(url.pathname)
           if (regex) {
+            if (!artist) return
             const type = regex[1]
             const name = regex[2]
             return `${randomInstance}/release.php?artist=${artist}&type=${type}&name=${name}`
