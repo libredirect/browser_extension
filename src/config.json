@@ -1143,6 +1143,7 @@
       "name": "Pastebin",
       "options": {
         "enabled": false,
+        "redirectType": "main_frame",
         "unsupportedUrls": "bypass",
         "frontend": "pasted",
         "instance": "public",
